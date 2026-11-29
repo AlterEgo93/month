@@ -15,7 +15,7 @@
   "stalker_evac_200": 1,
   "stalker_evac_nrk": 0,
   "black_missions": 86,
-  "black_distance": 2047,
+  "black_distance": 2053,
   "black_weight": 20029,
   "black_evac_300": 2,
   "black_evac_200": 1,
@@ -27,7 +27,7 @@
   "bears_evac_200": 1,
   "bears_evac_nrk": 3,
   "recon_ops": 4,
-  "destroyed_uav": 74,
+  "destroyed_uav": 76,
   "total_missions_stats": 5107,
   "total_distance_stats": 70285,
   "total_weight_stats": 525102,
@@ -38,5 +38,5 @@
   "strike_ops_stats": 64,
   "engineer_ops_stats": 19,
   "recon_ops_stats": 58,
-  "destroyed_uav_stats": 534
+  "destroyed_uav_stats": 536
 }
