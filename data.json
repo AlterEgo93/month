@@ -1,5 +1,5 @@
 {
-  "total_missions": 311,
+  "total_missions": 320,
   "total_distance": 6895,
   "total_weight": 53182,
   "evac_people": 5,
@@ -20,15 +20,15 @@
   "black_evac_300": 2,
   "black_evac_200": 1,
   "black_evac_nrk": 5,
-  "bears_missions": 116,
+  "bears_missions": 125,
   "bears_distance": 2142,
   "bears_weight": 17556,
   "bears_evac_300": 0,
   "bears_evac_200": 1,
   "bears_evac_nrk": 3,
-  "recon_ops": 5,
+  "recon_ops": 14,
   "destroyed_uav": 76,
-  "total_missions_stats": 5115,
+  "total_missions_stats": 5124,
   "total_distance_stats": 70619,
   "total_weight_stats": 526152,
   "evac_people_stats": 185,
@@ -37,6 +37,6 @@
   "evac_nrk_stats": 208,
   "strike_ops_stats": 64,
   "engineer_ops_stats": 19,
-  "recon_ops_stats": 59,
+  "recon_ops_stats": 68,
   "destroyed_uav_stats": 536
 }
