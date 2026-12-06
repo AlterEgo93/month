@@ -1,6 +1,6 @@
 {
   "total_missions": 61,
-  "total_distance": 1109,
+  "total_distance": 1123,
   "total_weight": 7352,
   "evac_people": 4,
   "evac_300": 2,
@@ -29,7 +29,7 @@
   "recon_ops": 7,
   "destroyed_uav": 0,
   "total_missions_stats": 5210,
-  "total_distance_stats": 71977,
+  "total_distance_stats": 71991,
   "total_weight_stats": 533879,
   "evac_people_stats": 189,
   "evac_300_stats": 117,
