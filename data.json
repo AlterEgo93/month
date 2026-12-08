@@ -1,5 +1,5 @@
 {
-  "total_missions": 84,
+  "total_missions": 85,
   "total_distance": 1676,
   "total_weight": 10347,
   "evac_people": 4,
@@ -28,7 +28,7 @@
   "bears_evac_nrk": 2,
   "recon_ops": 9,
   "destroyed_uav": 0,
-  "total_missions_stats": 5238,
+  "total_missions_stats": 5239,
   "total_distance_stats": 72544,
   "total_weight_stats": 536874,
   "evac_people_stats": 189,
