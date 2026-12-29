@@ -27,7 +27,7 @@
   "bears_evac_200": 1,
   "bears_evac_nrk": 5,
   "recon_ops": 15,
-  "destroyed_uav": 59,
+  "destroyed_uav": 60,
   "total_missions_stats": 5543,
   "total_distance_stats": 78908,
   "total_weight_stats": 569652,
@@ -38,5 +38,5 @@
   "strike_ops_stats": 64,
   "engineer_ops_stats": 19,
   "recon_ops_stats": 87,
-  "destroyed_uav_stats": 596
+  "destroyed_uav_stats": 597
 }
