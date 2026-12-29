@@ -1,5 +1,5 @@
 {
-  "total_missions": 348,
+  "total_missions": 349,
   "total_distance": 7842,
   "total_weight": 43195,
   "evac_people": 14,
@@ -26,9 +26,9 @@
   "bears_evac_300": 0,
   "bears_evac_200": 1,
   "bears_evac_nrk": 5,
-  "recon_ops": 13,
+  "recon_ops": 14,
   "destroyed_uav": 59,
-  "total_missions_stats": 5541,
+  "total_missions_stats": 5542,
   "total_distance_stats": 78709,
   "total_weight_stats": 569652,
   "evac_people_stats": 199,
@@ -37,6 +37,6 @@
   "evac_nrk_stats": 219,
   "strike_ops_stats": 64,
   "engineer_ops_stats": 19,
-  "recon_ops_stats": 85,
+  "recon_ops_stats": 86,
   "destroyed_uav_stats": 596
 }
